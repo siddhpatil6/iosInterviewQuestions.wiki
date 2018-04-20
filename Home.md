@@ -1,4 +1,6 @@
 Welcome to the iosInterviewQuestions wiki!
+# How to integrate PayPal?
+https://www.simplifiedcoding.net/android-paypal-integration-tutorial/
 
 # App Delegate life Cycle Methods
 
