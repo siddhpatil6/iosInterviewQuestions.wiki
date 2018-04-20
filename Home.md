@@ -23,6 +23,19 @@ Lets you know that your app is transitioning away from being the foreground app.
 * applicationWillTerminate:—<br>
 * Lets you know that your app is being terminated. This method is not called if your app is suspended.<br>
 
+# what is dataSource?
+
+# what is notificationCenter?
+
+#What is delegate?
+
+# what is block?
+
+# What is NSOperation?
+
+# Type of NSOperation?
+
+# what is
 
 # What is @synthesize in Objective-C ? 
 synthesize generates getter and setter methods for your property.
