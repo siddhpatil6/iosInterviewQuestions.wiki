@@ -62,3 +62,38 @@ for more details check this out
 
 * The completion handlers have to marked @escaping since they are executed some point after the enclosing function has been executed.
 
+# Why is design pattern very important? 
+Design patterns are reusable solutions to common problems in software design. They’re templates designed to help you write code that’s easy to understand and reuse. Most common Cocoa design patterns:
+
+Creational: Singleton.
+Structural: Decorator, Adapter, Facade.
+Behavioral: Observer, and, Memento
+
+# What is Singleton Pattern ? 
+The Singleton design pattern ensures that only one instance exists for a given class and that there’s a global access point to that instance. It usually uses lazy loading to create the single instance when it’s needed the first time.
+
+# What is Facade Design Pattern? 
+The Facade design pattern provides a single interface to a complex subsystem. Instead of exposing the user to a set of classes and their APIs, you only expose one simple unified API.
+
+# What is Decorator Design Pattern ? 
+The Decorator pattern dynamically adds behaviors and responsibilities to an object without modifying its code. It’s an alternative to subclassing where you modify a class’s behavior by wrapping it with another object.
+
+In Objective-C there are two very common implementations of this pattern: Category and Delegation. In Swift there are also two very common implementations of this pattern: Extensions and Delegation.
+
+# What is Adapter Pattern ? 
+An Adapter allows classes with incompatible interfaces to work together. It wraps itself around an object and exposes a standard interface to interact with that object.
+
+# What is Observer Pattern ? 
+In the Observer pattern, one object notifies other objects of any state changes.
+
+Cocoa implements the observer pattern in two ways: Notifications and Key-Value Observing (KVO).
+
+# What is Memento Pattern ? 
+In Memento Pattern saves your stuff somewhere. Later on, this externalized state can be restored without violating encapsulation; that is, private data remains private. One of Apple’s specialized implementations of the Memento pattern is Archiving other hand iOS uses the Memento pattern as part of State Restoration.
+
+# Explain MVC
+
+Models — responsible for the domain data or a data access layer which manipulates the data, think of ‘Person’ or ‘PersonDataProvider’ classes.
+Views — responsible for the presentation layer (GUI), for iOS environment think of everything starting with ‘UI’ prefix.
+Controller/Presenter/ViewModel — the glue or the mediator between the Model and the View, in general responsible for altering the Model by reacting to the user’s actions performed on the View and updating the View with changes from the Model.
+
