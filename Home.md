@@ -357,3 +357,10 @@ Expression patterns allow you to compare a given value against a given expressio
 
 # What are benefits of Guard ? <br>
 There are two big benefits to guard. One is avoiding the pyramid of doom, as others have mentioned — lots of annoying if let statements nested inside each other moving further and further to the right. The other benefit is provide an early exit out of the function using break or using return.
+
+# What is Extension?
+# What is DataSource?
+# What is Block?
+# What is Closure?
+# what is the difference between swift and objective C?
+# What is the difference between Notification & Delegate?
