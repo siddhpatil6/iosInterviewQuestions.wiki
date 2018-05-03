@@ -31,3 +31,22 @@ In Swift, you can even extend a protocol to provide implementations of its requi
 In Project, we use it to add more feature to color by giving alpha
 UIColor+FlatColor
 custom notification
+
+# How to call Next ViewController on Condition in StoryBoard
+
+This helps to call next view controller
+```
+self.performSegue(withIdentifier: "registerflow", sender: nil)
+```
+* Here we mention condition for segue which data to pass on which controller
+ public override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
+        if segue.identifier=="registerflow"
+        {
+            let destination=segue.destination as! RegisterScreenVC
+        }
+        else if segue.identifier=="UserLogin"
+        {
+            let destinaion = segue.destination as! UserLoginVC
+            
+        }
+    }
