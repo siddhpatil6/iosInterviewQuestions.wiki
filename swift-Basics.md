@@ -1,9 +1,12 @@
 # How to Concatinate String
+
+```
 let a = "Hello"
 let b = "World"
 
 let first = a + ", " + b
 let second = "\(a), \(b)"
+```
 
 # Why to use extensions and how to use it?
 
